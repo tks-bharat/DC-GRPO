@@ -1,0 +1,79 @@
+{
+  "beta": 1.0,
+  "control_c": 0.85,
+  "original_dc_weight": {
+    "mean": 0.8462319527938962,
+    "within_group_sd": 0.07976079528150791
+  },
+  "rule": "beta = grid value with median within-group sd closest to 0.15; c = mean original DC weight (beta 0.5)",
+  "n_groups": 100,
+  "seed": 12345,
+  "table": [
+    {
+      "beta": 0.25,
+      "median within-group sd": 0.042,
+      "mean within-group sd": 0.043,
+      "p5 weight": 0.94,
+      "p95 weight": 1.1,
+      "share at clip": 0.0
+    },
+    {
+      "beta": 0.5,
+      "median within-group sd": 0.085,
+      "mean within-group sd": 0.088,
+      "p5 weight": 0.88,
+      "p95 weight": 1.2,
+      "share at clip": 0.0
+    },
+    {
+      "beta": 1,
+      "median within-group sd": 0.177,
+      "mean within-group sd": 0.179,
+      "p5 weight": 0.76,
+      "p95 weight": 1.41,
+      "share at clip": 0.0
+    },
+    {
+      "beta": 2,
+      "median within-group sd": 0.36,
+      "mean within-group sd": 0.376,
+      "p5 weight": 0.55,
+      "p95 weight": 1.92,
+      "share at clip": 0.001
+    },
+    {
+      "beta": 3,
+      "median within-group sd": 0.545,
+      "mean within-group sd": 0.534,
+      "p5 weight": 0.39,
+      "p95 weight": 2.42,
+      "share at clip": 0.006
+    },
+    {
+      "beta": 4,
+      "median within-group sd": 0.674,
+      "mean within-group sd": 0.633,
+      "p5 weight": 0.3,
+      "p95 weight": 2.67,
+      "share at clip": 0.018
+    },
+    {
+      "beta": 6,
+      "median within-group sd": 0.773,
+      "mean within-group sd": 0.757,
+      "p5 weight": 0.16,
+      "p95 weight": 2.75,
+      "share at clip": 0.048
+    },
+    {
+      "beta": 8,
+      "median within-group sd": 0.836,
+      "mean within-group sd": 0.828,
+      "p5 weight": 0.1,
+      "p95 weight": 2.79,
+      "share at clip": 0.079
+    }
+  ],
+  "mean_ntok": 57.64125,
+  "share_capped": 0.11375
+}

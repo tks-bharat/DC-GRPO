@@ -1,0 +1,174 @@
+{
+  "log_file": "results/stage0_rollouts.jsonl",
+  "n_groups": 8656,
+  "n_rollouts": 69248,
+  "test1_within_group_signal": {
+    "s3e": {
+      "estimator": "S3E per-sample H (Eq. 5)",
+      "pooled_rho": -0.11556500847112941,
+      "ci95": [
+        -0.13056078649972308,
+        -0.10034114908371633
+      ],
+      "n_groups_testable": 2556,
+      "n_groups_significant_p05": 198
+    },
+    "token_entropy": {
+      "estimator": "token entropy (Eq. 8)",
+      "pooled_rho": -0.07597439369694674,
+      "ci95": [
+        -0.09323068041420217,
+        -0.0587388936182602
+      ],
+      "n_groups_testable": 2556,
+      "n_groups_significant_p05": 268
+    },
+    "sequence_entropy": {
+      "estimator": "sequence entropy (Eq. 9)",
+      "pooled_rho": 0.0,
+      "ci95": [
+        null,
+        null
+      ],
+      "n_groups_testable": 0,
+      "n_groups_significant_p05": 0
+    },
+    "reward_variance": {
+      "estimator": "reward variance (Eq. 10)",
+      "pooled_rho": 0.0,
+      "ci95": [
+        null,
+        null
+      ],
+      "n_groups_testable": 0,
+      "n_groups_significant_p05": 0
+    }
+  },
+  "stage1_gate_pass": true,
+  "test2_weight_decorrelation": {
+    "uniform_mass": {
+      "spearman_vs_full": 0.4486,
+      "p": 0.0
+    },
+    "similarity_blind": {
+      "spearman_vs_full": 0.5586,
+      "p": 0.0
+    },
+    "dra_style": {
+      "spearman_vs_full": -0.4486,
+      "p": 0.0
+    },
+    "length": {
+      "spearman_vs_full": -0.0416,
+      "p": 6.157108972246352e-28
+    },
+    "reward_rank": {
+      "spearman_vs_full": 0.1159,
+      "p": 4.035999040550346e-62,
+      "n_completions": 20448,
+      "note": "computed on 20448/69248 completions (groups with logged rewards only)"
+    }
+  },
+  "skip_rl_runs": [],
+  "similarity_encoder": "sentence-transformers/LaBSE",
+  "test4_repetition_and_reward": {
+    "n_completions": 69248,
+    "n_repetitive": 47,
+    "rep_n_gram": 8,
+    "min_repeats": 2,
+    "n_repetitive_loose_n4": 1981,
+    "repetition_by_500_group_block": [
+      {
+        "groups": "0-499",
+        "rep_rate": 0.0015
+      },
+      {
+        "groups": "500-999",
+        "rep_rate": 0.001
+      },
+      {
+        "groups": "1000-1499",
+        "rep_rate": 0.001
+      },
+      {
+        "groups": "1500-1999",
+        "rep_rate": 0.0008
+      },
+      {
+        "groups": "2000-2499",
+        "rep_rate": 0.0008
+      },
+      {
+        "groups": "2500-2999",
+        "rep_rate": 0.0003
+      },
+      {
+        "groups": "3000-3499",
+        "rep_rate": 0.001
+      },
+      {
+        "groups": "3500-3999",
+        "rep_rate": 0.0003
+      },
+      {
+        "groups": "4000-4499",
+        "rep_rate": 0.0008
+      },
+      {
+        "groups": "4500-4999",
+        "rep_rate": 0.0003
+      },
+      {
+        "groups": "5000-5499",
+        "rep_rate": 0.0003
+      },
+      {
+        "groups": "5500-5999",
+        "rep_rate": 0.0008
+      },
+      {
+        "groups": "6000-6499",
+        "rep_rate": 0.0005
+      },
+      {
+        "groups": "6500-6999",
+        "rep_rate": 0.0
+      },
+      {
+        "groups": "7000-7499",
+        "rep_rate": 0.0018
+      },
+      {
+        "groups": "7500-7999",
+        "rep_rate": 0.0003
+      },
+      {
+        "groups": "8000-8499",
+        "rep_rate": 0.0008
+      },
+      {
+        "groups": "8500-8655",
+        "rep_rate": 0.0
+      }
+    ],
+    "reward": {
+      "mean_repetitive": 0.9280120730400085,
+      "n_repetitive": 11,
+      "mean_clean": 0.9549302908524891,
+      "n_clean": 20437,
+      "mannwhitney_p": 0.22643468398506494
+    },
+    "h_sample": {
+      "mean_repetitive": 0.12796382978723406,
+      "n_repetitive": 47,
+      "mean_clean": 0.1432380948252193,
+      "n_clean": 69201,
+      "mannwhitney_p": 0.5923527548520736,
+      "encoder": "sentence-transformers/LaBSE"
+    }
+  },
+  "config": {
+    "decorr_threshold": 0.9,
+    "bootstrap_iters": 2000
+  }
+}

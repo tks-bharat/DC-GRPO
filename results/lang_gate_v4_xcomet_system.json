@@ -1,0 +1,44 @@
+{
+  "kan": {
+    "name": "Kannada",
+    "xcomet_qe": {
+      "true_reference": 0.7210313942014557,
+      "wrong_content": 0.19335816467750522,
+      "system": 0.1942712832946343
+    },
+    "auc_system_gt_wrong": 0.6436036419031425,
+    "auc_ci95": [
+      0.5917029794168704,
+      0.6953439968824173
+    ],
+    "paired_win_rate": 0.6323024054982818
+  },
+  "npi": {
+    "name": "Nepali",
+    "xcomet_qe": {
+      "true_reference": 0.7772965904363652,
+      "wrong_content": 0.1999536250362691,
+      "system": 0.2251824910250009
+    },
+    "auc_system_gt_wrong": 0.7323838877670316,
+    "auc_ci95": [
+      0.6788172671555602,
+      0.7817355723243702
+    ],
+    "paired_win_rate": 0.7594501718213058
+  },
+  "guc": {
+    "name": "Wayuunaiki",
+    "xcomet_qe": {
+      "true_reference": 0.38038288936018944,
+      "wrong_content": 0.2755799451718728,
+      "system": 0.3466883852363874
+    },
+    "auc_system_gt_wrong": 0.48790833333333333,
+    "auc_ci95": [
+      0.45225708333333337,
+      0.5250279166666666
+    ],
+    "paired_win_rate": 0.49499999999999994
+  }
+}

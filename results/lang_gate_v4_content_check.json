@@ -1,0 +1,26 @@
+{
+  "kan": {
+    "matched_minus_mismatched_chrF": 3.082360930338824,
+    "ci95": [
+      2.617087388788255,
+      3.6165763525874084
+    ],
+    "share_sentences_matched_gt_mismatched": 0.8384879725085911
+  },
+  "npi": {
+    "matched_minus_mismatched_chrF": 6.471474694184949,
+    "ci95": [
+      5.724671780130307,
+      7.2866402917405475
+    ],
+    "share_sentences_matched_gt_mismatched": 0.9553264604810997
+  },
+  "guc": {
+    "matched_minus_mismatched_chrF": 3.361494738149214,
+    "ci95": [
+      2.76276107895461,
+      3.9878189314051515
+    ],
+    "share_sentences_matched_gt_mismatched": 0.7783333333333333
+  }
+}

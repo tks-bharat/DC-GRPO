@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 420" role="img" aria-labelledby="title desc">
+  <title id="title">Audited DC-GRPO findings: XSum parity and a one-seed Tibetan repetition lead</title>
+  <desc id="desc">XSum ROUGE-L is 0.2057 for both GRPO and DC-GRPO. Tibetan repeated 8-gram rate is 8.5 percent for GRPO and 5.4 percent for DC-GRPO in one matched training-seed pair. Translation-quality gains are not established.</desc>
+  <style>text{font-family:Arial,sans-serif}.label{font-size:11px;letter-spacing:1px;fill:#65734e}.title{font-family:Georgia,serif;font-size:26px;fill:#252d27}.tick{font-size:12px;fill:#646b61}.value{font-family:Georgia,serif;font-size:20px;fill:#415b32}.note{font-size:11px;fill:#646b61}</style>
+  <rect x="1" y="1" width="1098" height="418" rx="8" fill="#f8f7f3" stroke="#dce1d0"/>
+  <path d="M550 25V395" stroke="#dce1d0"/>
+  <text class="label" x="30" y="35">01 / VALID-REWARD CONTROL</text><text class="title" x="30" y="74">XSum: parity, not superiority.</text>
+  <text class="label" x="580" y="35">02 / ONE MATCHED TRAINING-SEED PAIR</text><text class="title" x="580" y="74">Tibetan: less 8-gram repetition.</text>
+  <g stroke="#e0e4d7"><path d="M78 305H511M78 229H511M78 153H511M78 115H511"/><path d="M625 305H1058M625 258H1058M625 210H1058M625 163H1058M625 115H1058"/></g>
+  <g class="tick" text-anchor="end"><text x="66" y="309">0</text><text x="66" y="233">0.10</text><text x="66" y="157">0.20</text><text x="66" y="119">0.25</text><text x="613" y="309">0%</text><text x="613" y="262">3%</text><text x="613" y="214">6%</text><text x="613" y="167">9%</text><text x="613" y="119">12%</text></g>
+  <rect x="127" y="205.82" width="72" height="99.18" rx="2" fill="#c8d2b5"/><rect x="269" y="148.668" width="72" height="156.332" rx="2" fill="#a9bb8c"/><rect x="411" y="148.668" width="72" height="156.332" rx="2" fill="#526c3c"/>
+  <g text-anchor="middle"><text class="value" x="163" y="193">0.1305</text><text class="value" x="305" y="136">0.2057</text><text class="value" x="447" y="136">0.2057</text><text class="tick" x="163" y="329">SFT start</text><text class="tick" x="305" y="329">GRPO</text><text class="tick" x="447" y="329">DC-GRPO</text></g>
+  <rect x="674" y="141.77" width="72" height="163.23" rx="2" fill="#c8d2b5"/><rect x="816" y="171.15" width="72" height="133.85" rx="2" fill="#a9bb8c"/><rect x="958" y="220.12" width="72" height="84.88" rx="2" fill="#526c3c"/>
+  <g text-anchor="middle"><text class="value" x="710" y="129">10.3%</text><text class="value" x="852" y="159">8.5%</text><text class="value" x="994" y="208">5.4%</text><text class="tick" x="710" y="329">SFT start</text><text class="tick" x="852" y="329">GRPO</text><text class="tick" x="994" y="329">DC-GRPO</text></g>
+  <text class="note" x="30" y="366">DC−GRPO ≈ +0.0000 · 95% CI [−0.0022, +0.0023]</text><text class="note" x="30" y="388">500 prompts · 3 clean training seeds · ROUGE-L F1 (↑)</text>
+  <text class="note" x="580" y="366">DC−GRPO = −3.1 pp · 95% CI [−5.6, −0.6]</text><text class="note" x="580" y="388">97 sentences · 5 decoding seeds · post hoc · repetition rate (↓)</text>
+</svg>

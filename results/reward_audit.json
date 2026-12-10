@@ -1,0 +1,54 @@
+{
+  "n": 97,
+  "raw_mean": {
+    "ceiling": 0.9839113047442485,
+    "shuffled": 0.9041356141726995,
+    "loop": 0.8919299463021386,
+    "system:sft": 0.9312267914875266,
+    "system:grpo": 0.92718414455345,
+    "system:dc_grpo": 0.9280648861349243
+  },
+  "squashed_mean": {
+    "ceiling": 0.9919556523721242,
+    "shuffled": 0.9520678070863497,
+    "loop": 0.9459649731510693,
+    "system:sft": 0.9656133957437634,
+    "system:grpo": 0.9635920722767249,
+    "system:dc_grpo": 0.9640324430674622
+  },
+  "auc_ceiling_gt_shuffled": 0.9914975023913275,
+  "auc_ceiling_gt_loop": 0.9995748751195663,
+  "auc_system_gt_shuffled": {
+    "sft": 0.6147305771070252,
+    "grpo": 0.624083324476565,
+    "dc_grpo": 0.6084599851206292
+  },
+  "auc_system_gt_loop": {
+    "sft": 0.7333404187480073,
+    "grpo": 0.722818577957275,
+    "dc_grpo": 0.7175045169518546
+  },
+  "spearman_comet_vs": {
+    "sft": {
+      "chrf": 0.0745976225541763,
+      "xcomet": 0.374802756154008,
+      "neg_metricx": 0.1721418835405485
+    },
+    "grpo": {
+      "chrf": 0.25327424784346725,
+      "xcomet": 0.5236035135703766,
+      "neg_metricx": 0.15194028918029284
+    },
+    "dc_grpo": {
+      "chrf": 0.0550441826215022,
+      "xcomet": 0.55090206185567,
+      "neg_metricx": 0.16917330715405976
+    }
+  },
+  "comet_loop_vs_clean": {
+    "mean_loop": 0.9027750719996059,
+    "n_loop": 17,
+    "mean_clean": 0.9304415274710551
+  },
+  "verdict": "COMET-22 separates a perfect reference from wrong-content text (AUC 0.99) but model outputs beat wrong-content text only with AUC 0.61-0.62; its dynamic range at the model's operating point is compressed. Treat COMET-22 reward/eval gains on en->bod as NOT informative."
+}

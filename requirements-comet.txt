@@ -1,0 +1,57 @@
+# ============================================================================
+# DC-GRPO notebook suite — COMET-22 side stack (single-venv, resolver-verified)
+# Target: Python 3.10.12 venvs (notebooks declare kernelspec Python 3.10)
+#
+# ── Why this file exists (NO-PROXY RULE) ────────────────────────────────────
+# COMET-22 (`Unbabel/wmt22-comet-da`) is the paper's reward model (Table 4) and
+# headline metric (Table 3). It is a HARD requirement in notebooks 04/05/06/07/08:
+# there is no chrF++ fallback anywhere in the suite. `unbabel-comet` pins
+# `transformers<5.0` and `numpy<2.0`, so this file is the FULL stack re-pinned
+# to a version set that satisfies BOTH TRL 1.13 (transformers>=4.56.2) and
+# COMET 2.2.7 — verified jointly resolvable for py3.10 with:
+#     uv pip compile requirements-comet.txt --python-version 3.10
+#     uv pip compile requirements-comet.txt --python-version 3.10 --python-platform linux
+#
+# ── How to use (ONE venv, install this INSTEAD of requirements.txt) ─────────
+#   python3.10 -m venv .venv
+#   source .venv/bin/activate            # (Windows: .venv\Scripts\activate)
+#   python -m pip install --upgrade pip
+#   pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cu128
+#   pip install -r requirements-comet.txt
+#
+# The plain `requirements.txt` remains available for CPU-only plumbing checks;
+# every training/eval notebook hard-fails without COMET, so GPU runs need THIS file.
+# ============================================================================
+
+# ── Core deep-learning stack (COMET-compatible pin set, verified Sep 2026) ──
+torch==2.11.0
+transformers==4.56.2       # floor required by TRL 1.13.0 AND <5.0 required by COMET 2.2.7
+trl==1.13.0                # TRL 1.x API only — notebooks 05/06 hook _generate_and_score_completions
+peft==0.21.0
+accelerate==1.13.0
+datasets==4.7.0            # floor demanded by TRL 1.13.0; still numpy<2-compatible (5.x pulls numpy>=2)
+huggingface_hub==0.36.0    # <1.0 required by COMET 2.2.7; >=0.34 satisfied for TRL/PEFT
+bitsandbytes==0.49.2       # 8-bit AdamW; auto-skipped on CPU-only machines
+
+# ── COMET-22 (the paper's reward model — REQUIRED, not optional) ────────────
+unbabel-comet==2.2.7       # pulls pytorch-lightning + transformers<5.0 + numpy<2.0
+
+# ── Metrics / MT evaluation ─────────────────────────────────────────────────
+sacrebleu==2.6.0           # BLEU + chrF++ (reporting only — NEVER a reward substitute)
+sentencepiece==0.2.1       # tokenizer for MetricX-24 / XLM-R
+sacremoses==0.2.0
+rouge-score==0.1.2         # ROUGE-L reward for the XSum second domain (nb 11)
+bert-score==0.3.13         # BERTScore-F1 for XSum (nb 11)
+
+# ── Numerics & plotting (numpy<2.0 constraint applies here) ─────────────────
+numpy==1.26.4              # COMET 2.2.7 requires numpy<2.0; 1.26.4 is the last 1.x
+scipy==1.15.3              # supports numpy 1.26; 1.16+ needs numpy>=1.25 anyway
+scikit-learn==1.7.2        # 1.8+ requires Python >=3.11
+pandas==2.3.3              # 3.0 dropped py3.10
+matplotlib==3.10.9
+tqdm==4.67.3
+
+# ── Notebook tooling (tools/*.py + kernels) ────────────────────────────────
+nbformat==5.10.4
+ipykernel
+jupyterlab

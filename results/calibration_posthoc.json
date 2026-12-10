@@ -1,0 +1,49 @@
+{
+  "n_sentences": 97,
+  "group_size": 8,
+  "paper_h3_band": [
+    -0.75,
+    -0.65
+  ],
+  "comet22": {
+    "between_sentence": {
+      "rho": 0.08193509362507889,
+      "ci95": [
+        -0.11708912111647997,
+        0.262600817464472
+      ]
+    },
+    "within_sentence": {
+      "rho": -0.03472272200357789,
+      "ci95": [
+        -0.11141878304145664,
+        0.0470803104636675
+      ]
+    }
+  },
+  "xcomet": {
+    "between_sentence": {
+      "rho": 0.1875394487691984,
+      "ci95": [
+        -0.034023001486174265,
+        0.3989981928485425
+      ]
+    },
+    "within_sentence": {
+      "rho": 0.025047570156358907,
+      "ci95": [
+        -0.05245716910656174,
+        0.10536321476745877
+      ]
+    }
+  },
+  "h3_verdict": "NOT SUPPORTED (measured rho is outside the hypothesised band and its CI includes 0)",
+  "weight_flatness": {
+    "w_std": 0.029117944554692035,
+    "w_range": [
+      0.8561737741485157,
+      1.0
+    ],
+    "share_zero_H_samples": 0.1018041237113402
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "n_sentences": 97,
+  "eval_seeds": [
+    42,
+    43,
+    44,
+    1,
+    2
+  ],
+  "train_steps_new": 1000,
+  "rates": {
+    "sft": 0.10309278350515463,
+    "grpo_s42": 0.10927835051546392,
+    "dc_grpo_s42": 0.05360824742268042,
+    "grpo_b0_s43": 0.0845360824742268,
+    "dc_grpo_b0.5_s43": 0.053608247422680416
+  },
+  "cap": {
+    "sft": 0.3690721649484536,
+    "grpo_s42": 0.3752577319587629,
+    "dc_grpo_s42": 0.2639175257731959,
+    "grpo_b0_s43": 0.26804123711340205,
+    "dc_grpo_b0.5_s43": 0.24536082474226806
+  },
+  "chrf": {
+    "sft": 18.20539025866364,
+    "grpo_s42": 18.16502026404952,
+    "dc_grpo_s42": 18.066622198486602,
+    "grpo_b0_s43": 18.134134131606753,
+    "dc_grpo_b0.5_s43": 17.674514468906494
+  },
+  "dist_from_sft": {
+    "sft": 0.0,
+    "grpo_s42": 0.091,
+    "dc_grpo_s42": 0.262,
+    "grpo_b0_s43": 0.29,
+    "dc_grpo_b0.5_s43": 0.295
+  },
+  "status": {
+    "sft": "start point",
+    "grpo_s42": "AFFECTED: policy reset at ~step 1430 (~600 effective steps of 2000)",
+    "dc_grpo_s42": "AFFECTED: reset at ~steps 400 and 600 (~1400 effective steps of 2000)",
+    "grpo_b0_s43": "clean: 1000 uninterrupted steps",
+    "dc_grpo_b0.5_s43": "clean: 1000 steps, working resume (NEW)"
+  },
+  "comparisons": {
+    "DC-GRPO s43 (new, clean) - GRPO s43 (clean)": {
+      "diff": -0.030927835051546393,
+      "ci95": [
+        -0.05567010309278351,
+        -0.006185567010309279
+      ],
+      "p": 0.0146
+    },
+    "DC-GRPO s43 (new) - SFT": {
+      "diff": -0.049484536082474224,
+      "ci95": [
+        -0.08247422680412371,
+        -0.016494845360824743
+      ],
+      "p": 0.003
+    },
+    "GRPO s43 - SFT": {
+      "diff": -0.018556701030927835,
+      "ci95": [
+        -0.04742268041237114,
+        0.010309278350515465
+      ],
+      "p": 0.2382
+    },
+    "DC-GRPO s42 (~1400 eff. steps) - GRPO s42 (~600 eff. steps)": {
+      "diff": -0.05567010309278351,
+      "ci95": [
+        -0.0907216494845361,
+        -0.022680412371134023
+      ],
+      "p": 0.002
+    }
+  },
+  "integrity_new_run": {
+    "dTheta_from_SFT": 0.295,
+    "log_restarts": [],
+    "kl_collapses_at_step": [],
+    "looks_reset": false
+  },
+  "verdict": "DC LOWER, CI excludes 0",
+  "P2_distance_ratio": 1.0172413793103448,
+  "train_clipped": {
+    "grpo_b0_s43": {
+      "all_steps": 0.213,
+      "second_half": 0.18581249999999996
+    },
+    "dc_grpo_b0.5_s43": {
+      "all_steps": 0.16731249999999995,
+      "second_half": 0.145875
+    }
+  }
+}

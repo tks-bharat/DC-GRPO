@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title description">
+  <title id="title">DC-GRPO: Direction Uncertainty and Group-Relative Learning</title>
+  <desc id="description">Conditioning Group-Relative Advantages on Direction Uncertainty in Low-Resource Machine Translation. Tanmay Kumar Shrivastava, under the guidance of Dr. Rajesh Kumar Mundotiya, MATRA Lab, IIT Bhilai. Paper in preparation.</desc>
+  <rect width="1200" height="630" fill="#0d0f14"/>
+  <path d="M75 80H1125M75 555H1125" stroke="#2a2f3e"/>
+  <text x="600" y="52" text-anchor="middle" fill="#a1a7b7" font-family="Arial,sans-serif" font-size="15" letter-spacing="3">RESEARCH PROJECT / PAPER IN PREPARATION</text>
+  <text x="600" y="202" text-anchor="middle" fill="#eeeff5" font-family="Georgia,serif" font-size="110" letter-spacing="-5">DC-GRPO</text>
+  <g fill="#eeeff5" font-family="Georgia,serif" font-size="36" text-anchor="middle"><text x="600" y="270">Conditioning Group-Relative Advantages</text><text x="600" y="318">on Direction Uncertainty</text><text x="600" y="366">in Low-Resource Machine Translation</text></g>
+  <text x="600" y="432" text-anchor="middle" fill="#b1acff" font-family="Georgia,serif" font-size="28">Tanmay Kumar Shrivastava</text>
+  <text x="600" y="471" text-anchor="middle" fill="#a1a7b7" font-family="Arial,sans-serif" font-size="17">Under the guidance of PI Dr. Rajesh Kumar Mundotiya</text>
+  <text x="600" y="517" text-anchor="middle" fill="#eeeff5" font-family="Arial,sans-serif" font-size="18">MATRA Lab · Department of CSE · IIT Bhilai</text>
+  <text x="600" y="593" text-anchor="middle" fill="#a1a7b7" font-family="Arial,sans-serif" font-size="15">METHOD / AUDITED FINDINGS / MEASUREMENT LIMITS</text>
+</svg>

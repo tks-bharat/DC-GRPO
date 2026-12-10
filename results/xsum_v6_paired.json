@@ -1,0 +1,367 @@
+{
+  "n_prompts": 500,
+  "non_inferiority_margin": 0.01,
+  "dc_lennorm_beta": 1.0,
+  "control_constant": 0.85,
+  "integrity": {
+    "grpo_b0_s42": {
+      "dTheta_from_SFT": 0.409,
+      "log_restarts": [],
+      "kl_collapses_at_step": [],
+      "looks_reset": false
+    },
+    "grpo_b0_s43": {
+      "dTheta_from_SFT": 0.398,
+      "log_restarts": [],
+      "kl_collapses_at_step": [],
+      "looks_reset": false
+    },
+    "grpo_b0_s44": {
+      "dTheta_from_SFT": 0.411,
+      "log_restarts": [],
+      "kl_collapses_at_step": [],
+      "looks_reset": false
+    },
+    "dc_grpo_b0.5_s44": {
+      "dTheta_from_SFT": 0.392,
+      "log_restarts": [],
+      "kl_collapses_at_step": [],
+      "looks_reset": false
+    },
+    "const_dcmean_s42": {
+      "dTheta_from_SFT": 0.364,
+      "log_restarts": [],
+      "kl_collapses_at_step": [],
+      "looks_reset": false
+    },
+    "const_dcmean_s43": {
+      "dTheta_from_SFT": 0.372,
+      "log_restarts": [],
+      "kl_collapses_at_step": [],
+      "looks_reset": false
+    },
+    "const_dcmean_s44": {
+      "dTheta_from_SFT": 0.384,
+      "log_restarts": [],
+      "kl_collapses_at_step": [],
+      "looks_reset": false
+    },
+    "dc_lennorm_s43": {
+      "dTheta_from_SFT": 0.392,
+      "log_restarts": [],
+      "kl_collapses_at_step": [],
+      "looks_reset": false
+    },
+    "dc_grpo_b0.5_s42": {
+      "dTheta_from_SFT": 0.41,
+      "log_restarts": [],
+      "kl_collapses_at_step": [],
+      "looks_reset": false
+    },
+    "dc_grpo_b0.5_s43": {
+      "dTheta_from_SFT": 0.398,
+      "log_restarts": [],
+      "kl_collapses_at_step": [],
+      "looks_reset": false
+    },
+    "dc_lennorm_s42": {
+      "dTheta_from_SFT": 0.411,
+      "log_restarts": [],
+      "kl_collapses_at_step": [],
+      "looks_reset": false
+    },
+    "dc_lennorm_s44": {
+      "dTheta_from_SFT": 0.401,
+      "log_restarts": [],
+      "kl_collapses_at_step": [],
+      "looks_reset": false
+    }
+  },
+  "excluded_by_audit": [],
+  "discarded_corrupted_runs": {
+    "dc_grpo_b0.5_s42": "nb 11 v4: restart 280->210, KL collapse at 210-220",
+    "dc_grpo_b0.5_s43": "nb 11 v4: restart 440->410, KL collapse at 410-430",
+    "dc_lennorm_s42": "nb 15: three restarts, KL collapses at 160, 310, 460",
+    "dc_lennorm_s44": "nb 15: three restarts, KL collapses at 260 and 610"
+  },
+  "table": [
+    {
+      "arm": "sft_init",
+      "seeds": [
+        0
+      ],
+      "ROUGE-L": 0.1305,
+      "per seed": [
+        0.1305
+      ],
+      "sd across seeds": null,
+      "words": 26.2,
+      "group diversity": 0.2463
+    },
+    {
+      "arm": "grpo_b0",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "ROUGE-L": 0.2057,
+      "per seed": [
+        0.2057,
+        0.2048,
+        0.2065
+      ],
+      "sd across seeds": 0.0009,
+      "words": 25.3,
+      "group diversity": 0.2043
+    },
+    {
+      "arm": "dc_grpo_b0.5",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "ROUGE-L": 0.2057,
+      "per seed": [
+        0.2053,
+        0.2038,
+        0.2079
+      ],
+      "sd across seeds": 0.0021,
+      "words": 25.2,
+      "group diversity": 0.2073
+    },
+    {
+      "arm": "dc_lennorm",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "ROUGE-L": 0.2066,
+      "per seed": [
+        0.2078,
+        0.206,
+        0.2059
+      ],
+      "sd across seeds": 0.0011,
+      "words": 25.4,
+      "group diversity": 0.2045
+    },
+    {
+      "arm": "const_dcmean",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "ROUGE-L": 0.2016,
+      "per seed": [
+        0.1982,
+        0.202,
+        0.2047
+      ],
+      "sd across seeds": 0.0033,
+      "words": 26.4,
+      "group diversity": 0.2027
+    }
+  ],
+  "comparisons": [
+    {
+      "diff": 2.006292293196965e-05,
+      "ci95": [
+        -0.002237287637032583,
+        0.0022747926076568644
+      ],
+      "p": 0.9842,
+      "A": "dc_grpo_b0.5",
+      "B": "grpo_b0",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "per_seed_diff": {
+        "42": -0.0003486858635936563,
+        "43": -0.0009678128924551777,
+        "44": 0.0013766875248447386
+      },
+      "seed_t_interval": [
+        -0.0029980900786221163,
+        0.0030382159244860527
+      ],
+      "family": "primary",
+      "p_holm": null,
+      "label": "NON-INFERIOR (not better)"
+    },
+    {
+      "diff": 0.0009237534222113597,
+      "ci95": [
+        -0.00127904335654203,
+        0.003144915075569057
+      ],
+      "p": 0.4138,
+      "A": "dc_lennorm",
+      "B": "grpo_b0",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "per_seed_diff": {
+        "42": 0.0021418302542334233,
+        "43": 0.0012454032985247387,
+        "44": -0.0006159732861241163
+      },
+      "seed_t_interval": [
+        -0.0025708236481650285,
+        0.004418330492587726
+      ],
+      "family": "secondary",
+      "p_holm": 0.8168,
+      "label": "NON-INFERIOR (not better)"
+    },
+    {
+      "diff": 0.0009036904992793899,
+      "ci95": [
+        -0.0012569586434959122,
+        0.003033285164700623
+      ],
+      "p": 0.4084,
+      "A": "dc_lennorm",
+      "B": "dc_grpo_b0.5",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "per_seed_diff": {
+        "42": 0.0024905161178270796,
+        "43": 0.0022132161909799164,
+        "44": -0.001992660810968855
+      },
+      "seed_t_interval": [
+        -0.005336818438888995,
+        0.0071441994374477555
+      ],
+      "family": "secondary",
+      "p_holm": 0.8168,
+      "label": "NON-INFERIOR (not better)"
+    },
+    {
+      "diff": -0.004026265607591945,
+      "ci95": [
+        -0.006866370409212087,
+        -0.0012040704742864237
+      ],
+      "p": 0.0054,
+      "A": "const_dcmean",
+      "B": "grpo_b0",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "per_seed_diff": {
+        "42": -0.0074730943720542065,
+        "43": -0.0027506674283951926,
+        "44": -0.0018550350223264234
+      },
+      "seed_t_interval": [
+        -0.01152449888188855,
+        0.0034719676667046675
+      ],
+      "family": "secondary",
+      "p_holm": 0.0162,
+      "label": "WORSE"
+    },
+    {
+      "diff": 0.004046328530523914,
+      "ci95": [
+        0.0016872593619564886,
+        0.0064942283493091375
+      ],
+      "p": 0.0008,
+      "A": "dc_grpo_b0.5",
+      "B": "const_dcmean",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "per_seed_diff": {
+        "42": 0.00712440850846055,
+        "43": 0.001782854535940015,
+        "44": 0.003231722547171162
+      },
+      "seed_t_interval": [
+        -0.00281580093604771,
+        0.010908457997095528
+      ],
+      "family": "secondary",
+      "p_holm": 0.0032,
+      "label": "BETTER"
+    },
+    {
+      "diff": 0.004950019029803304,
+      "ci95": [
+        0.0022248058158256135,
+        0.007881805417428835
+      ],
+      "p": 0.0002,
+      "A": "dc_lennorm",
+      "B": "const_dcmean",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "per_seed_diff": {
+        "42": 0.00961492462628763,
+        "43": 0.003996070726919931,
+        "44": 0.001239061736202307
+      },
+      "seed_t_interval": [
+        -0.005653869222468068,
+        0.015553907282074647
+      ],
+      "family": "secondary",
+      "p_holm": 0.001,
+      "label": "BETTER"
+    },
+    {
+      "diff": 0.07516119106657498,
+      "ci95": [
+        0.06674187874212922,
+        0.08376276168333883
+      ],
+      "p": 0.0,
+      "A": "dc_grpo_b0.5",
+      "B": "sft_init",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "per_seed_diff": {
+        "42": 0.07479936760663128,
+        "43": 0.07330566903962832,
+        "44": 0.07737853655346538
+      },
+      "seed_t_interval": [
+        0.07004287285218555,
+        0.08027950928096445
+      ],
+      "family": "secondary",
+      "p_holm": 0.0,
+      "label": "BETTER"
+    }
+  ],
+  "predictions": {
+    "P1 original DC-GRPO non-inferior to GRPO": true,
+    "P2 original DC-GRPO is not BETTER than GRPO": true,
+    "P3 dc_lennorm is not BETTER than GRPO": true,
+    "P4 new adapters within +-30% of the GRPO distance from SFT": true
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "p_tilde_and_weights": {
+    "mean_group_entropy_of_p_nats": 0.05995700627827282,
+    "max_possible_nats": 2.0794415416798357,
+    "share_groups_p_nearly_one_hot(H<0.05)": 0.8277495378927912,
+    "share_groups_top_p_is_shortest_completion": 0.6496072088724584,
+    "weights_quantiles(0,5,50,95,100)": [
+      0.3803,
+      0.8911,
+      0.9316,
+      1.0,
+      1.0
+    ],
+    "mean_w_loop": 0.9437620145384961,
+    "n_loop": 47,
+    "mean_w_clean": 0.9343938306865063,
+    "mean_within_group_rho(w, n_tokens)": -0.29732641930159076,
+    "share_groups_whose_top_p_completion_loops": 0.0012707948243992607
+  },
+  "within_group_rho_by_p_tilde": {
+    "seq_logprob (as trained)": {
+      "mean_within_group_rho": -0.11563772539325631,
+      "ci95": [
+        -0.131,
+        -0.0997
+      ],
+      "n_groups": 2556,
+      "mean_group_entropy_nats": 0.05218523690262031
+    },
+    "mean_token_logprob": {
+      "mean_within_group_rho": -0.12237276726416878,
+      "ci95": [
+        -0.1368,
+        -0.1072
+      ],
+      "n_groups": 2556,
+      "mean_group_entropy_nats": 2.064988281300794
+    },
+    "mean_token_logprob, T=0.1": {
+      "mean_within_group_rho": -0.10369708678118449,
+      "ci95": [
+        -0.1199,
+        -0.087
+      ],
+      "n_groups": 2556,
+      "mean_group_entropy_nats": 1.458965276370737
+    },
+    "uniform 1/G": {
+      "mean_within_group_rho": -0.11584932446501396,
+      "ci95": [
+        -0.1306,
+        -0.1006
+      ],
+      "n_groups": 2556,
+      "mean_group_entropy_nats": 2.0794415416798353
+    }
+  }
+}

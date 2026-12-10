@@ -1,0 +1,940 @@
+{
+  "method": "KL collapse = a logged KL below 35% of the mean of the 3 previous logs; log_restarts = non-increasing steps in train_log.jsonl; dTheta = L2 distance of the final LoRA weights from the SFT adapter (SFT adapter norm 55.8)",
+  "cause": "transformers Trainer._load_from_checkpoint does not load the root (default) adapter when the checkpoint also holds a 'ref' sub-adapter (TRL GRPO + PEFT): verified directly, live policy distance to checkpoint unchanged after the resume call",
+  "runs": [
+    {
+      "group": "xsum_v4",
+      "run": "dc_grpo_b0.5_s42",
+      "total_steps": 1000,
+      "dTheta_from_SFT": 0.307,
+      "log_restarts": [
+        [
+          280,
+          210
+        ]
+      ],
+      "kl_collapses_at_step": [
+        210,
+        220
+      ],
+      "effective_steps_after_last_reset_approx": 800,
+      "resumed": true
+    },
+    {
+      "group": "xsum_v4",
+      "run": "dc_grpo_b0.5_s43",
+      "total_steps": 1000,
+      "dTheta_from_SFT": 0.233,
+      "log_restarts": [
+        [
+          440,
+          410
+        ]
+      ],
+      "kl_collapses_at_step": [
+        410,
+        420,
+        430
+      ],
+      "effective_steps_after_last_reset_approx": 600,
+      "resumed": true
+    },
+    {
+      "group": "xsum_v4",
+      "run": "dc_grpo_b0.5_s44",
+      "total_steps": 1000,
+      "dTheta_from_SFT": 0.392,
+      "log_restarts": [],
+      "kl_collapses_at_step": [],
+      "effective_steps_after_last_reset_approx": 1000,
+      "resumed": false
+    },
+    {
+      "group": "xsum_v4",
+      "run": "grpo_b0_s42",
+      "total_steps": 1000,
+      "dTheta_from_SFT": 0.409,
+      "log_restarts": [],
+      "kl_collapses_at_step": [],
+      "effective_steps_after_last_reset_approx": 1000,
+      "resumed": false
+    },
+    {
+      "group": "xsum_v4",
+      "run": "grpo_b0_s43",
+      "total_steps": 1000,
+      "dTheta_from_SFT": 0.398,
+      "log_restarts": [],
+      "kl_collapses_at_step": [],
+      "effective_steps_after_last_reset_approx": 1000,
+      "resumed": false
+    },
+    {
+      "group": "xsum_v4",
+      "run": "grpo_b0_s44",
+      "total_steps": 1000,
+      "dTheta_from_SFT": 0.411,
+      "log_restarts": [],
+      "kl_collapses_at_step": [],
+      "effective_steps_after_last_reset_approx": 1000,
+      "resumed": false
+    },
+    {
+      "group": "xsum_v4",
+      "run": "sign_flip_b-0.5_s42",
+      "total_steps": 1000,
+      "dTheta_from_SFT": 0.423,
+      "log_restarts": [],
+      "kl_collapses_at_step": [],
+      "effective_steps_after_last_reset_approx": 1000,
+      "resumed": false
+    },
+    {
+      "group": "xsum_v5",
+      "run": "const_dcmean_s42",
+      "total_steps": 1000,
+      "dTheta_from_SFT": 0.364,
+      "log_restarts": [],
+      "kl_collapses_at_step": [],
+      "effective_steps_after_last_reset_approx": 1000,
+      "resumed": false
+    },
+    {
+      "group": "xsum_v5",
+      "run": "const_dcmean_s43",
+      "total_steps": 1000,
+      "dTheta_from_SFT": 0.372,
+      "log_restarts": [],
+      "kl_collapses_at_step": [],
+      "effective_steps_after_last_reset_approx": 1000,
+      "resumed": false
+    },
+    {
+      "group": "xsum_v5",
+      "run": "const_dcmean_s44",
+      "total_steps": 1000,
+      "dTheta_from_SFT": 0.384,
+      "log_restarts": [],
+      "kl_collapses_at_step": [],
+      "effective_steps_after_last_reset_approx": 1000,
+      "resumed": false
+    },
+    {
+      "group": "xsum_v5",
+      "run": "dc_lennorm_s42",
+      "total_steps": 1000,
+      "dTheta_from_SFT": 0.199,
+      "log_restarts": [
+        [
+          30,
+          10
+        ],
+        [
+          330,
+          310
+        ],
+        [
+          490,
+          460
+        ]
+      ],
+      "kl_collapses_at_step": [
+        160,
+        170,
+        310,
+        320,
+        330,
+        460,
+        470,
+        480
+      ],
+      "effective_steps_after_last_reset_approx": 550,
+      "resumed": true
+    },
+    {
+      "group": "xsum_v5",
+      "run": "dc_lennorm_s43",
+      "total_steps": 1000,
+      "dTheta_from_SFT": 0.392,
+      "log_restarts": [],
+      "kl_collapses_at_step": [],
+      "effective_steps_after_last_reset_approx": 1000,
+      "resumed": false
+    },
+    {
+      "group": "xsum_v5",
+      "run": "dc_lennorm_s44",
+      "total_steps": 1000,
+      "dTheta_from_SFT": 0.157,
+      "log_restarts": [
+        [
+          40,
+          10
+        ],
+        [
+          610,
+          610
+        ],
+        [
+          640,
+          610
+        ]
+      ],
+      "kl_collapses_at_step": [
+        260,
+        270,
+        280,
+        610,
+        620,
+        630
+      ],
+      "effective_steps_after_last_reset_approx": 400,
+      "resumed": true
+    },
+    {
+      "group": "tibetan",
+      "run": "grpo_baseline",
+      "total_steps": 2000,
+      "dTheta_from_SFT": 0.091,
+      "log_restarts": [],
+      "kl_collapses_at_step": [
+        1410,
+        1420,
+        1430
+      ],
+      "effective_steps_after_last_reset_approx": 600,
+      "resumed": true
+    },
+    {
+      "group": "tibetan",
+      "run": "dc_grpo",
+      "total_steps": 2000,
+      "dTheta_from_SFT": 0.262,
+      "log_restarts": [],
+      "kl_collapses_at_step": [
+        410,
+        420,
+        610,
+        620
+      ],
+      "effective_steps_after_last_reset_approx": 1400,
+      "resumed": true
+    },
+    {
+      "group": "tibetan",
+      "run": "ablations/dra_style_b0.5_g8",
+      "total_steps": 2000,
+      "dTheta_from_SFT": 0.218,
+      "log_restarts": [
+        [
+          530,
+          510
+        ],
+        [
+          540,
+          520
+        ],
+        [
+          560,
+          530
+        ],
+        [
+          570,
+          540
+        ],
+        [
+          580,
+          550
+        ],
+        [
+          590,
+          560
+        ],
+        [
+          600,
+          570
+        ],
+        [
+          610,
+          580
+        ],
+        [
+          620,
+          590
+        ],
+        [
+          630,
+          600
+        ],
+        [
+          640,
+          610
+        ],
+        [
+          650,
+          620
+        ],
+        [
+          660,
+          630
+        ],
+        [
+          670,
+          640
+        ],
+        [
+          680,
+          650
+        ],
+        [
+          690,
+          660
+        ],
+        [
+          700,
+          670
+        ],
+        [
+          710,
+          680
+        ],
+        [
+          720,
+          690
+        ],
+        [
+          730,
+          700
+        ],
+        [
+          740,
+          710
+        ],
+        [
+          750,
+          720
+        ],
+        [
+          760,
+          730
+        ],
+        [
+          770,
+          740
+        ],
+        [
+          780,
+          750
+        ],
+        [
+          790,
+          760
+        ],
+        [
+          800,
+          770
+        ],
+        [
+          810,
+          780
+        ],
+        [
+          820,
+          790
+        ],
+        [
+          830,
+          800
+        ],
+        [
+          840,
+          810
+        ],
+        [
+          860,
+          820
+        ],
+        [
+          870,
+          830
+        ],
+        [
+          880,
+          840
+        ],
+        [
+          890,
+          850
+        ],
+        [
+          900,
+          860
+        ],
+        [
+          910,
+          870
+        ],
+        [
+          920,
+          880
+        ],
+        [
+          930,
+          890
+        ],
+        [
+          940,
+          900
+        ],
+        [
+          950,
+          910
+        ],
+        [
+          960,
+          920
+        ],
+        [
+          970,
+          930
+        ],
+        [
+          980,
+          940
+        ],
+        [
+          990,
+          950
+        ],
+        [
+          1000,
+          960
+        ],
+        [
+          1010,
+          970
+        ],
+        [
+          1020,
+          980
+        ]
+      ],
+      "kl_collapses_at_step": [
+        510
+      ],
+      "effective_steps_after_last_reset_approx": 1050,
+      "resumed": true
+    },
+    {
+      "group": "tibetan",
+      "run": "ablations/group_scalar_b0.5_g8",
+      "total_steps": 2000,
+      "dTheta_from_SFT": 0.097,
+      "log_restarts": [
+        [
+          1420,
+          1410
+        ],
+        [
+          1430,
+          1420
+        ],
+        [
+          1440,
+          1430
+        ],
+        [
+          1450,
+          1440
+        ],
+        [
+          1460,
+          1450
+        ],
+        [
+          1470,
+          1460
+        ],
+        [
+          1480,
+          1470
+        ],
+        [
+          1490,
+          1480
+        ],
+        [
+          1500,
+          1490
+        ],
+        [
+          1510,
+          1500
+        ],
+        [
+          1520,
+          1510
+        ],
+        [
+          1530,
+          1520
+        ],
+        [
+          1540,
+          1530
+        ],
+        [
+          1550,
+          1540
+        ],
+        [
+          1560,
+          1550
+        ],
+        [
+          1570,
+          1560
+        ],
+        [
+          1580,
+          1570
+        ],
+        [
+          1590,
+          1580
+        ],
+        [
+          1600,
+          1590
+        ],
+        [
+          1610,
+          1600
+        ],
+        [
+          1620,
+          1610
+        ],
+        [
+          1630,
+          1620
+        ],
+        [
+          1640,
+          1630
+        ],
+        [
+          1650,
+          1640
+        ],
+        [
+          1660,
+          1650
+        ],
+        [
+          1670,
+          1660
+        ],
+        [
+          1680,
+          1670
+        ],
+        [
+          1690,
+          1680
+        ],
+        [
+          1700,
+          1690
+        ],
+        [
+          1710,
+          1700
+        ],
+        [
+          1720,
+          1710
+        ],
+        [
+          1730,
+          1720
+        ],
+        [
+          1740,
+          1730
+        ],
+        [
+          1750,
+          1740
+        ],
+        [
+          1760,
+          1750
+        ]
+      ],
+      "kl_collapses_at_step": [
+        1410,
+        1420,
+        1430
+      ],
+      "effective_steps_after_last_reset_approx": 250,
+      "resumed": true
+    },
+    {
+      "group": "tibetan",
+      "run": "ablations/random_gate_b0.5_g8",
+      "total_steps": 2000,
+      "dTheta_from_SFT": 0.231,
+      "log_restarts": [
+        [
+          60,
+          10
+        ],
+        [
+          540,
+          510
+        ],
+        [
+          660,
+          610
+        ]
+      ],
+      "kl_collapses_at_step": [
+        510,
+        520
+      ],
+      "effective_steps_after_last_reset_approx": 1400,
+      "resumed": true
+    },
+    {
+      "group": "tibetan",
+      "run": "ablations/reward_variance_b0.5_g8",
+      "total_steps": 2000,
+      "dTheta_from_SFT": 0.004,
+      "log_restarts": [
+        [
+          620,
+          610
+        ],
+        [
+          610,
+          610
+        ],
+        [
+          990,
+          910
+        ],
+        [
+          1000,
+          920
+        ],
+        [
+          1010,
+          930
+        ],
+        [
+          1020,
+          940
+        ],
+        [
+          1030,
+          950
+        ],
+        [
+          1040,
+          960
+        ],
+        [
+          1050,
+          970
+        ],
+        [
+          1060,
+          980
+        ],
+        [
+          1070,
+          990
+        ],
+        [
+          1080,
+          1000
+        ],
+        [
+          1090,
+          1010
+        ],
+        [
+          1100,
+          1020
+        ],
+        [
+          1110,
+          1030
+        ],
+        [
+          1120,
+          1040
+        ],
+        [
+          1130,
+          1050
+        ],
+        [
+          1140,
+          1060
+        ],
+        [
+          1150,
+          1070
+        ],
+        [
+          1160,
+          1080
+        ],
+        [
+          1170,
+          1090
+        ],
+        [
+          1180,
+          1100
+        ],
+        [
+          1190,
+          1110
+        ],
+        [
+          1200,
+          1120
+        ],
+        [
+          1210,
+          1130
+        ],
+        [
+          1220,
+          1140
+        ],
+        [
+          1230,
+          1150
+        ],
+        [
+          1240,
+          1160
+        ],
+        [
+          1250,
+          1170
+        ],
+        [
+          1260,
+          1180
+        ],
+        [
+          1270,
+          1190
+        ],
+        [
+          1280,
+          1200
+        ],
+        [
+          1290,
+          1210
+        ],
+        [
+          1300,
+          1220
+        ],
+        [
+          1310,
+          1230
+        ],
+        [
+          1320,
+          1240
+        ],
+        [
+          1330,
+          1250
+        ],
+        [
+          1340,
+          1260
+        ],
+        [
+          1970,
+          1910
+        ],
+        [
+          1990,
+          1910
+        ]
+      ],
+      "kl_collapses_at_step": [
+        610,
+        620,
+        630,
+        910,
+        920,
+        1310,
+        1320,
+        1330,
+        1910,
+        1920
+      ],
+      "effective_steps_after_last_reset_approx": 100,
+      "resumed": true
+    },
+    {
+      "group": "tibetan",
+      "run": "ablations/s3e_b0.5_g4",
+      "total_steps": 2000,
+      "dTheta_from_SFT": 0.348,
+      "log_restarts": [],
+      "kl_collapses_at_step": [],
+      "effective_steps_after_last_reset_approx": 2000,
+      "resumed": false
+    },
+    {
+      "group": "tibetan",
+      "run": "ablations/s3e_b1_g8",
+      "total_steps": 2000,
+      "dTheta_from_SFT": 0.033,
+      "log_restarts": [
+        [
+          1730,
+          1710
+        ]
+      ],
+      "kl_collapses_at_step": [
+        1710,
+        1720,
+        1730
+      ],
+      "effective_steps_after_last_reset_approx": 300,
+      "resumed": true
+    },
+    {
+      "group": "tibetan",
+      "run": "ablations/sequence_entropy_b0.5_g8",
+      "total_steps": 2000,
+      "dTheta_from_SFT": 0.071,
+      "log_restarts": [
+        [
+          1530,
+          1510
+        ]
+      ],
+      "kl_collapses_at_step": [
+        1510,
+        1520,
+        1530
+      ],
+      "effective_steps_after_last_reset_approx": 500,
+      "resumed": true
+    },
+    {
+      "group": "tibetan",
+      "run": "ablations/sign_flip_b-0.5_g8",
+      "total_steps": 2000,
+      "dTheta_from_SFT": 0.119,
+      "log_restarts": [
+        [
+          1350,
+          1310
+        ]
+      ],
+      "kl_collapses_at_step": [
+        1310,
+        1320,
+        1330
+      ],
+      "effective_steps_after_last_reset_approx": 700,
+      "resumed": true
+    },
+    {
+      "group": "tibetan",
+      "run": "ablations/similarity_blind_b0.5_g8",
+      "total_steps": 2000,
+      "dTheta_from_SFT": 0.145,
+      "log_restarts": [
+        [
+          1050,
+          1010
+        ]
+      ],
+      "kl_collapses_at_step": [
+        1010,
+        1020
+      ],
+      "effective_steps_after_last_reset_approx": 1000,
+      "resumed": true
+    },
+    {
+      "group": "tibetan",
+      "run": "ablations/token_entropy_b0.5_g8",
+      "total_steps": 2000,
+      "dTheta_from_SFT": 0.196,
+      "log_restarts": [
+        [
+          1070,
+          1010
+        ]
+      ],
+      "kl_collapses_at_step": [
+        1010,
+        1020,
+        1030
+      ],
+      "effective_steps_after_last_reset_approx": 1000,
+      "resumed": true
+    },
+    {
+      "group": "tibetan",
+      "run": "ablations/uniform_mass_b0.5_g8",
+      "total_steps": 2000,
+      "dTheta_from_SFT": 0.389,
+      "log_restarts": [],
+      "kl_collapses_at_step": [],
+      "effective_steps_after_last_reset_approx": 2000,
+      "resumed": false
+    },
+    {
+      "group": "tibetan_13b",
+      "run": "replication_v4_1000/dc_grpo_b0.5_s43",
+      "total_steps": 1000,
+      "dTheta_from_SFT": 0.003,
+      "log_restarts": [
+        [
+          990,
+          960
+        ]
+      ],
+      "kl_collapses_at_step": [
+        960,
+        970,
+        980
+      ],
+      "effective_steps_after_last_reset_approx": 50,
+      "resumed": true
+    },
+    {
+      "group": "tibetan_13b",
+      "run": "replication_v4_1000/grpo_b0_s43",
+      "total_steps": 1000,
+      "dTheta_from_SFT": 0.29,
+      "log_restarts": [
+        [
+          170,
+          10
+        ]
+      ],
+      "kl_collapses_at_step": [],
+      "effective_steps_after_last_reset_approx": 1000,
+      "resumed": false
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "rules": {
+    "G1_auc": 0.75,
+    "cap_regime": 0.15,
+    "detector_fp_max": 0.05
+  },
+  "languages": {
+    "kan": {
+      "name": "Kannada",
+      "n_sentences": 97,
+      "hit_cap": 0.37800687285223367,
+      "loop8": 0.006872852233676976,
+      "ref_loop8_false_positive": 0.0,
+      "ref_tokens_mean": 201.5257731958763,
+      "sys_tokens_mean": 211.81443298969074,
+      "chrf": 17.679402745680395,
+      "chrf_floor_mean": 14.26936355626,
+      "chrf_floor_sd": 0.1853640846081806,
+      "chrf_floor_max": 14.62709147235268,
+      "bleu": 0.3865460945948031,
+      "bleu_floor_mean": 0.12337752225497603,
+      "bleu_floor_max": 0.2155193752406945,
+      "truncation_prone": true,
+      "detector_ok": true,
+      "comet22": {
+        "raw": {
+          "ceiling": 0.9540871652131228,
+          "wrong_content": 0.513206310083776,
+          "loop_control": 0.7769309371402583,
+          "system": 0.413496710692894
+        },
+        "reward_value_(s+1)/2": {
+          "ceiling": 0.9770435826065614,
+          "wrong_content": 0.756603155041888,
+          "system": 0.706748355346447
+        },
+        "auc_system_gt_wrong": 0.07971091508130514,
+        "auc_ci95": [
+          0.047010840684451057,
+          0.11599266659581249
+        ],
+        "auc_system_gt_loop": 0.0014525100081482268,
+        "auc_ceiling_gt_wrong": 1.0,
+        "paired_win_rate_vs_wrong": 0.061855670103092786
+      },
+      "xcomet_qe_probe": {
+        "name": "Kannada",
+        "true_reference": 0.7210313942014557,
+        "wrong_content": 0.19335816467750522,
+        "auc_true_gt_wrong": 0.9998937187798916,
+        "auc_ci95": [
+          0.9993623126793496,
+          1.0
+        ],
+        "paired_win_rate": 1.0
+      },
+      "gate": {
+        "G1_comet_auc": false,
+        "G2_chrf_above_floor": true,
+        "verdict": "FAIL",
+        "truncation_prone": true,
+        "detector_ok": true
+      }
+    },
+    "npi": {
+      "name": "Nepali",
+      "n_sentences": 97,
+      "hit_cap": 0.034364261168384876,
+      "loop8": 0.0,
+      "ref_loop8_false_positive": 0.0,
+      "ref_tokens_mean": 128.55670103092783,
+      "sys_tokens_mean": 142.41924398625432,
+      "chrf": 19.33408107410646,
+      "chrf_floor_mean": 12.831025315915035,
+      "chrf_floor_sd": 0.22157851794431216,
+      "chrf_floor_max": 13.375313911666536,
+      "bleu": 0.4099436347424512,
+      "bleu_floor_mean": 0.1313544803762677,
+      "bleu_floor_max": 0.2603892819736899,
+      "truncation_prone": false,
+      "detector_ok": true,
+      "comet22": {
+        "raw": {
+          "ceiling": 0.9408526764702552,
+          "wrong_content": 0.46578077895125164,
+          "loop_control": 0.7179114308553872,
+          "system": 0.4300160466395702
+        },
+        "reward_value_(s+1)/2": {
+          "ceiling": 0.9704263382351276,
+          "wrong_content": 0.7328903894756258,
+          "system": 0.7150080233197852
+        },
+        "auc_system_gt_wrong": 0.2995004782654905,
+        "auc_ci95": [
+          0.2355191837602296,
+          0.3607299748467779
+        ],
+        "auc_system_gt_loop": 0.013285152513550856,
+        "auc_ceiling_gt_wrong": 1.0,
+        "paired_win_rate_vs_wrong": 0.29896907216494845
+      },
+      "xcomet_qe_probe": {
+        "name": "Nepali",
+        "true_reference": 0.7772965904363652,
+        "wrong_content": 0.1999536250362691,
+        "auc_true_gt_wrong": 0.9998937187798916,
+        "auc_ci95": [
+          0.9993623126793496,
+          1.0
+        ],
+        "paired_win_rate": 1.0
+      },
+      "gate": {
+        "G1_comet_auc": false,
+        "G2_chrf_above_floor": true,
+        "verdict": "FAIL",
+        "truncation_prone": false,
+        "detector_ok": true
+      }
+    },
+    "guc": {
+      "name": "Wayuunaiki",
+      "n_sentences": 200,
+      "hit_cap": 0.01,
+      "loop8": 0.03166666666666667,
+      "ref_loop8_false_positive": 0.0,
+      "ref_tokens_mean": 37.45,
+      "sys_tokens_mean": 42.90166666666667,
+      "chrf": 19.329595169076445,
+      "chrf_floor_mean": 13.661133395915229,
+      "chrf_floor_sd": 0.3235390035523819,
+      "chrf_floor_max": 14.342525129179434,
+      "bleu": 0.1849269963960426,
+      "bleu_floor_mean": 0.13688696367335548,
+      "bleu_floor_max": 0.2553068726182743,
+      "truncation_prone": false,
+      "detector_ok": true,
+      "comet22": {
+        "raw": {
+          "ceiling": 0.9389603659510612,
+          "wrong_content": 0.5440600900848707,
+          "loop_control": 0.6700139066576958,
+          "system": 0.5961207481225332
+        },
+        "reward_value_(s+1)/2": {
+          "ceiling": 0.9694801829755306,
+          "wrong_content": 0.7720300450424353,
+          "system": 0.7980603740612665
+        },
+        "auc_system_gt_wrong": 0.7097166666666667,
+        "auc_ci95": [
+          0.6745787500000001,
+          0.7441670833333333
+        ],
+        "auc_system_gt_loop": 0.20646666666666666,
+        "auc_ceiling_gt_wrong": 1.0,
+        "paired_win_rate_vs_wrong": 0.7216666666666667
+      },
+      "xcomet_qe_probe": {
+        "name": "Wayuunaiki",
+        "true_reference": 0.38038288936018944,
+        "wrong_content": 0.2755799451718728,
+        "auc_true_gt_wrong": 0.54345,
+        "auc_ci95": [
+          0.5015,
+          0.586025
+        ],
+        "paired_win_rate": 0.535
+      },
+      "gate": {
+        "G1_comet_auc": false,
+        "G2_chrf_above_floor": true,
+        "verdict": "FAIL",
+        "truncation_prone": false,
+        "detector_ok": true
+      }
+    }
+  },
+  "tibetan_qe_anchor": {
+    "name": "Tibetan (anchor)",
+    "true_reference": 0.23144699448777228,
+    "wrong_content": 0.22204871951919236,
+    "auc_true_gt_wrong": 0.4989903284089701,
+    "auc_ci95": [
+      0.44319268785205657,
+      0.553621532575194
+    ],
+    "paired_win_rate": 0.4948453608247423
+  },
+  "predictions": {
+    "P1": "HELD    Kannada hits the cap in 37.8% of samples (rule: >= 15%)",
+    "P2": "HELD    Nepali hits the cap in 3.4% of samples (rule: < 5%)",
+    "P3": "FAILED  COMET-22 on Nepali: AUC 0.30 (rule: >= 0.75)",
+    "P4": "HELD    COMET-22 on Wayuunaiki: AUC 0.71 (rule: < 0.75)"
+  },
+  "candidates": []
+}

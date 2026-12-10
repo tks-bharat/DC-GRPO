@@ -1,0 +1,57 @@
+# ============================================================================
+# DC-GRPO notebook suite — pinned Python stack
+# Target: Python 3.10.12 venvs (notebooks declare kernelspec Python 3.10)
+#
+# ── How to use ──────────────────────────────────────────────────────────────
+#   python3.10 -m venv .venv
+#   source .venv/bin/activate            # (Windows: .venv\Scripts\activate)
+#   python -m pip install --upgrade pip
+#   pip install -r requirements.txt        # CPU/validation plumbing
+#   # GPU runs (nb 04/05/06/07/08/11) instead need the COMET stack:
+#   pip install -r requirements-comet.txt  # supersedes this file with the COMET-compatible set
+#   python -m ipykernel install --user --name dc-grpo --display-name "Python 3.10 (DC-GRPO)"
+#
+# On CUDA machines install torch with the matching wheel index FIRST, e.g.:
+#   pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cu128
+#   then: pip install -r requirements.txt   (torch is already satisfied)
+#
+# NOTE: COMET-22 (unbabel-comet) is the paper's reward model — REQUIRED for every
+#       training/eval notebook (04/05/06/07/08/11). There is NO chrF++ fallback
+#       anywhere in the suite (no-proxy rule). Because unbabel-comet pins
+#       transformers<5.0 + numpy<2.0, the GPU stack ships as requirements-comet.txt:
+#       a complete, jointly-resolvable pin set (TRL 1.13 + COMET 2.2.7), verified with
+#       `uv pip compile requirements-comet.txt --python-version 3.10` (win + linux).
+#       This file stays the CPU-plumbing/validation stack.
+# ============================================================================
+
+# ── Core deep-learning stack (versions verified Sep 2026) ──────────────────
+torch==2.11.0
+transformers==5.5.4        # TRL 1.13 requires >=4.56.2; 5.5.4 is the verified pairing
+trl==1.13.0                # TRL 1.x API only — notebooks 05/06 hook _generate_and_score_completions
+peft==0.21.0
+accelerate==1.13.0
+datasets==5.0.1
+huggingface_hub==1.10.2
+bitsandbytes==0.49.2       # 8-bit AdamW; auto-skipped on CPU-only machines
+
+# ── Metrics / MT evaluation ─────────────────────────────────────────────────
+# COMET-22 is intentionally NOT pinned here: it requires transformers<5.0 + numpy<2.0.
+# For GPU runs install requirements-comet.txt instead (complete COMET-compatible set).
+sacrebleu==2.6.0           # BLEU + chrF++ (reporting only — NEVER a reward substitute)
+sentencepiece==0.2.1       # tokenizer for MetricX-24 / XLM-R
+sacremoses==0.2.0
+rouge-score==0.1.2         # ROUGE-L reward for the XSum second domain (nb 11)
+bert-score==0.3.13         # BERTScore-F1 for XSum (nb 11)
+
+# ── Numerics & plotting (last cp310-compatible majors, verified) ───────────
+numpy==2.2.6               # 2.3+ dropped py3.10
+scipy==1.15.3              # 1.16+ dropped py3.10
+scikit-learn==1.7.2        # 1.8+ requires Python >=3.11
+pandas==2.3.3              # 3.0 dropped py3.10
+matplotlib==3.10.9
+tqdm==4.67.3
+
+# ── Notebook tooling (tools/*.py + kernels) ────────────────────────────────
+nbformat==5.10.4
+ipykernel
+jupyterlab

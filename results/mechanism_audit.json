@@ -1,0 +1,464 @@
+{
+  "length_specific_ratio": {
+    "Tibetan, baseline rollouts (nb04 log)": {
+      "ratio": 0.9317052386654977,
+      "ci95": [
+        0.46584959218777,
+        1.0029831360740973
+      ],
+      "uniform_scale": 0.9344001752894392
+    },
+    "XSum, sft_init (no RL)": {
+      "ratio": 0.9345255259664276,
+      "ci95": [
+        0.8853363245731258,
+        0.9684397224329399
+      ],
+      "uniform_scale": 0.871629291641519
+    },
+    "XSum, GRPO (3 seeds)": {
+      "ratio": 0.9872620935219132,
+      "ci95": [
+        0.894094442366299,
+        1.0503638844146612
+      ],
+      "uniform_scale": 0.9087211199895677
+    },
+    "XSum, DC-GRPO (3 seeds)": {
+      "ratio": 1.0263012593375735,
+      "ci95": [
+        1.002417711647705,
+        1.0676095436693018
+      ],
+      "uniform_scale": 0.9069597583653742
+    }
+  },
+  "r2_logw_on_length_and_confidence": {
+    "Tibetan, baseline rollouts (nb04 log)": 0.207,
+    "Tibetan, DC-GRPO policy samples (nb08 v4b)": 0.21,
+    "XSum, sft_init (no RL)": 0.222,
+    "XSum, GRPO (3 seeds)": 0.323,
+    "XSum, DC-GRPO (3 seeds)": 0.354
+  },
+  "tibetan_dose_response": {
+    "n_runs": 12,
+    "spearman_mean_weight_vs_loop": [
+      0.24253412675138536,
+      0.447977601119944
+    ],
+    "spearman_dtrunc_vs_loop": [
+      0.6643326080581425,
+      0.02214889255537223
+    ],
+    "spearman_final_trunc_vs_loop": [
+      0.5694279497641223,
+      0.055997200139993
+    ],
+    "spearman_dlen_vs_loop": [
+      0.5202181269450005,
+      0.08679566021698915
+    ],
+    "table": [
+      {
+        "run": "DC-GRPO main run (s3e b=0.5 G=8)",
+        "trunc first quarter": 0.2573,
+        "trunc last quarter": 0.1677,
+        "d_trunc": -0.0896,
+        "len first": 197.6097,
+        "len last": 186.0773,
+        "eval 8-gram loop rate": 0.0412,
+        "mean advantage weight": 0.9318
+      },
+      {
+        "run": "dra_style_b0.5_g8",
+        "trunc first quarter": 0.2431,
+        "trunc last quarter": 0.2259,
+        "d_trunc": -0.0173,
+        "len first": 195.5244,
+        "len last": 194.5239,
+        "eval 8-gram loop rate": 0.0722,
+        "mean advantage weight": 0.1425
+      },
+      {
+        "run": "group_scalar_b0.5_g8",
+        "trunc first quarter": 0.2104,
+        "trunc last quarter": 0.2239,
+        "d_trunc": 0.0134,
+        "len first": 191.7556,
+        "len last": 193.1893,
+        "eval 8-gram loop rate": 0.1443,
+        "mean advantage weight": 0.9972
+      },
+      {
+        "run": "random_gate_b0.5_g8",
+        "trunc first quarter": 0.2238,
+        "trunc last quarter": 0.2201,
+        "d_trunc": -0.0038,
+        "len first": 193.4589,
+        "len last": 193.9813,
+        "eval 8-gram loop rate": 0.0825,
+        "mean advantage weight": 0.5034
+      },
+      {
+        "run": "reward_variance_b0.5_g8",
+        "trunc first quarter": 0.1901,
+        "trunc last quarter": 0.2144,
+        "d_trunc": 0.0243,
+        "len first": 187.7512,
+        "len last": 191.3108,
+        "eval 8-gram loop rate": 0.0515,
+        "mean advantage weight": 0.9993
+      },
+      {
+        "run": "s3e_b0.5_g4",
+        "trunc first quarter": 0.2106,
+        "trunc last quarter": 0.1715,
+        "d_trunc": -0.0391,
+        "len first": 189.8309,
+        "len last": 186.3285,
+        "eval 8-gram loop rate": 0.0412,
+        "mean advantage weight": 0.9436
+      },
+      {
+        "run": "s3e_b1_g8",
+        "trunc first quarter": 0.2022,
+        "trunc last quarter": 0.2031,
+        "d_trunc": 0.0009,
+        "len first": 190.0939,
+        "len last": 190.2617,
+        "eval 8-gram loop rate": 0.1031,
+        "mean advantage weight": 0.8695
+      },
+      {
+        "run": "sequence_entropy_b0.5_g8",
+        "trunc first quarter": 0.1719,
+        "trunc last quarter": 0.2396,
+        "d_trunc": 0.0676,
+        "len first": 183.5129,
+        "len last": 193.7916,
+        "eval 8-gram loop rate": 0.0928,
+        "mean advantage weight": 0.9715
+      },
+      {
+        "run": "sign_flip_b-0.5_g8",
+        "trunc first quarter": 0.1789,
+        "trunc last quarter": 0.2337,
+        "d_trunc": 0.0547,
+        "len first": 186.1384,
+        "len last": 194.3269,
+        "eval 8-gram loop rate": 0.1031,
+        "mean advantage weight": 1.0746
+      },
+      {
+        "run": "similarity_blind_b0.5_g8",
+        "trunc first quarter": 0.2062,
+        "trunc last quarter": 0.2144,
+        "d_trunc": 0.0081,
+        "len first": 189.4531,
+        "len last": 191.2068,
+        "eval 8-gram loop rate": 0.0722,
+        "mean advantage weight": 0.2157
+      },
+      {
+        "run": "token_entropy_b0.5_g8",
+        "trunc first quarter": 0.1546,
+        "trunc last quarter": 0.1228,
+        "d_trunc": -0.0318,
+        "len first": 181.4234,
+        "len last": 175.6175,
+        "eval 8-gram loop rate": 0.0825,
+        "mean advantage weight": 2.5845
+      },
+      {
+        "run": "uniform_mass_b0.5_g8",
+        "trunc first quarter": 0.1888,
+        "trunc last quarter": 0.1536,
+        "d_trunc": -0.0352,
+        "len first": 187.7434,
+        "len last": 184.1244,
+        "eval 8-gram loop rate": 0.0206,
+        "mean advantage weight": 0.9371
+      }
+    ]
+  },
+  "xsum_length_vs_rouge": {
+    "spearman_final_len_vs_rouge": [
+      -0.5357142857142858,
+      0.23243837808109594
+    ],
+    "spearman_dlen_vs_rouge": [
+      -0.3214285714285715,
+      0.49262536873156343
+    ],
+    "spearman_within_dc_seeds": -1.0,
+    "table": [
+      {
+        "run": "dc_grpo_b0.5_s42",
+        "len first": 47.2274,
+        "len last": 37.7684,
+        "d_len": -9.459,
+        "greedy ROUGE-L": 0.1934
+      },
+      {
+        "run": "dc_grpo_b0.5_s43",
+        "len first": 44.9221,
+        "len last": 41.34,
+        "d_len": -3.5821,
+        "greedy ROUGE-L": 0.1849
+      },
+      {
+        "run": "dc_grpo_b0.5_s44",
+        "len first": 44.2884,
+        "len last": 35.9301,
+        "d_len": -8.3582,
+        "greedy ROUGE-L": 0.2079
+      },
+      {
+        "run": "grpo_b0_s42",
+        "len first": 44.1471,
+        "len last": 36.2505,
+        "d_len": -7.8966,
+        "greedy ROUGE-L": 0.2057
+      },
+      {
+        "run": "grpo_b0_s43",
+        "len first": 45.2618,
+        "len last": 35.4082,
+        "d_len": -9.8535,
+        "greedy ROUGE-L": 0.2048
+      },
+      {
+        "run": "grpo_b0_s44",
+        "len first": 43.5316,
+        "len last": 35.449,
+        "d_len": -8.0826,
+        "greedy ROUGE-L": 0.2065
+      },
+      {
+        "run": "sign_flip_b-0.5_s42",
+        "len first": 44.9716,
+        "len last": 35.4696,
+        "d_len": -9.502,
+        "greedy ROUGE-L": 0.2082
+      }
+    ]
+  },
+  "xsum_partial_correlations": {
+    "consensus | length": {
+      "rho": 0.11358809312643829,
+      "ci95": [
+        0.06804698677314615,
+        0.16016620004989812
+      ]
+    },
+    "consensus | length + confidence": {
+      "rho": 0.045141356830233334,
+      "ci95": [
+        0.0008536581741603491,
+        0.08988877636020101
+      ]
+    },
+    "confidence | length": {
+      "rho": 0.1911838866941459,
+      "ci95": [
+        0.14802715183676157,
+        0.2338937141986639
+      ]
+    },
+    "confidence | length + consensus": {
+      "rho": 0.16686499662756343,
+      "ci95": [
+        0.1254555954425466,
+        0.20735551984030468
+      ]
+    },
+    "-H (S3E as trained) | length + confidence": {
+      "rho": -0.018328896184177157,
+      "ci95": [
+        -0.057336026263113224,
+        0.020882778032904427
+      ]
+    }
+  },
+  "xsum_consensus_vs_quality": {
+    "completion length (tokens)": {
+      "rho_all": -0.11478694814236257,
+      "ci_all": [
+        -0.1638446757228296,
+        -0.0651264428607163
+      ],
+      "rho_len_controlled": null,
+      "ci_len_controlled": [
+        null,
+        null
+      ]
+    },
+    "mean token log-prob (confidence)": {
+      "rho_all": 0.1702783449325931,
+      "ci_all": [
+        0.1269046929690165,
+        0.21240412173939613
+      ],
+      "rho_len_controlled": 0.1911838866941459,
+      "ci_len_controlled": [
+        0.14802715183676157,
+        0.2338937141986639
+      ]
+    },
+    "consensus = mean similarity to the other samples": {
+      "rho_all": 0.11091124465280665,
+      "ci_all": [
+        0.06447440573768869,
+        0.15784978464716987
+      ],
+      "rho_len_controlled": 0.11358809312643829,
+      "ci_len_controlled": [
+        0.06804698677314615,
+        0.16016620004989812
+      ]
+    },
+    "-H, S3E as trained (sequence p~)": {
+      "rho_all": 0.12807712523043832,
+      "ci_all": [
+        0.08553716421656692,
+        0.17181894645806253
+      ],
+      "rho_len_controlled": 0.08523863729371879,
+      "ci_len_controlled": [
+        0.043964546970773476,
+        0.12876498926273985
+      ]
+    },
+    "-H, length-normalised p~": {
+      "rho_all": 0.13278928308834329,
+      "ci_all": [
+        0.08488299957674958,
+        0.17943511367422937
+      ],
+      "rho_len_controlled": 0.13986018373983006,
+      "ci_len_controlled": [
+        0.09249449184937053,
+        0.18717827713927748
+      ]
+    },
+    "-H, uniform p~": {
+      "rho_all": 0.11044608801131549,
+      "ci_all": [
+        0.06357285645985424,
+        0.1577762794876683
+      ],
+      "rho_len_controlled": 0.11305636114860285,
+      "ci_len_controlled": [
+        0.06652032567091544,
+        0.15928859082419333
+      ]
+    }
+  },
+  "verdicts": {
+    "H1": {
+      "pass": true,
+      "evidence": "median cosine(A, w*A) on Tibetan = 1.000 (|wA|/|A| = 0.93); XSum sft_init = 0.999; the weights act as a UNIFORM rescaling of the advantages by 0.93 (Tibetan) / 0.91 (XSum) with a within-group sd of only 0.026 / 0.040"
+    },
+    "H2": {
+      "pass": true,
+      "evidence": "within-group rho(w, length): Tibetan/baseline rollouts: -0.297 [-0.304, -0.290]; XSum/sft_init: -0.363 [-0.434, -0.288]"
+    },
+    "H3": {
+      "pass": true,
+      "evidence": "Spearman(change in truncation, loop rate) = +0.66 (p = 0.022), n = 12 runs; advantage-scale alternative: rho = +0.24 (p = 0.45)"
+    },
+    "H4": {
+      "pass": false,
+      "evidence": "Spearman(final length, ROUGE-L) = -0.54 (p = 0.232), n = 7 runs -> WEAK: correct sign and size, not significant"
+    },
+    "H5": {
+      "pass": true,
+      "evidence": "consensus vs ROUGE-L: raw +0.111 [0.064, 0.158], length-controlled +0.114 [0.068, 0.16]"
+    },
+    "H6": {
+      "pass": true,
+      "evidence": "top-p~ is the shortest in 61% of groups (Tibetan baseline 67%, XSum 56%); p~ entropy 0.06 nats (sequence-sum) vs 2.07 nats (length-normalised)"
+    },
+    "H7": {
+      "pass": true,
+      "evidence": "consensus vs ROUGE-L controlling for length AND token confidence: +0.045 [+0.001, +0.090]; token confidence controlling for length and consensus: +0.167"
+    }
+  },
+  "per_source": {
+    "Tibetan, baseline rollouts (nb04 log)": {
+      "w_mean": 0.9344001752894392,
+      "w_sd": 0.027205784113864824,
+      "w_p5": 0.9082494664491948,
+      "rho_w_len": -0.29731519511805143,
+      "ent_p": 0.05995647083446348,
+      "ent_p_meanlp": 2.066836961132908,
+      "top_is_shortest": 0.6665896487985212,
+      "top_p_gt_099": 0.8278650646950092,
+      "w_len_seqsoftmax_vs_meanlp": 0.43594956708055527,
+      "cos_A_wA": 0.9995111335922534,
+      "scale_wA_over_A": 0.9298835304187286,
+      "cov_A_len": -5.271944174494899,
+      "cov_wA_len": -4.861653774630257,
+      "rho_A_len": -0.05887595645789662
+    },
+    "Tibetan, DC-GRPO policy samples (nb08 v4b)": {
+      "w_mean": 0.9356889658879867,
+      "w_sd": 0.025723156315114862,
+      "w_p5": 0.913581060506019,
+      "rho_w_len": -0.27355403136205353,
+      "ent_p": 0.049212913732586606,
+      "ent_p_meanlp": 2.043435947036456,
+      "top_is_shortest": 0.6804123711340206,
+      "top_p_gt_099": 0.8556701030927835,
+      "w_len_seqsoftmax_vs_meanlp": 0.22606774668630342
+    },
+    "XSum, sft_init (no RL)": {
+      "w_mean": 0.871629291641519,
+      "w_sd": 0.05917260126948909,
+      "w_p5": 0.8046012039135125,
+      "rho_w_len": -0.3625690936259872,
+      "ent_p": 0.20804987617628684,
+      "ent_p_meanlp": 2.0418506904953024,
+      "top_is_shortest": 0.56,
+      "top_p_gt_099": 0.54,
+      "w_len_seqsoftmax_vs_meanlp": 0.49785714285714294,
+      "cos_A_wA": 0.9960528189348247,
+      "scale_wA_over_A": 0.8745234485419302,
+      "cov_A_len": -42.3069963029375,
+      "cov_wA_len": -34.420884114560714,
+      "rho_A_len": -0.17508366813565482
+    },
+    "XSum, GRPO (3 seeds)": {
+      "w_mean": 0.9087211199895677,
+      "w_sd": 0.04217766147982218,
+      "w_p5": 0.8565679876684676,
+      "rho_w_len": -0.2009617993438338,
+      "ent_p": 0.377608829416248,
+      "ent_p_meanlp": 2.057955060880766,
+      "top_is_shortest": 0.37,
+      "top_p_gt_099": 0.25333333333333335,
+      "w_len_seqsoftmax_vs_meanlp": 0.6231746031746032,
+      "cos_A_wA": 0.9988648601967188,
+      "scale_wA_over_A": 0.906474672028166,
+      "cov_A_len": -3.0685747436681563,
+      "cov_wA_len": -2.786337808873844,
+      "rho_A_len": -0.09893520396499465
+    },
+    "XSum, DC-GRPO (3 seeds)": {
+      "w_mean": 0.9069597583653742,
+      "w_sd": 0.042394922405145044,
+      "w_p5": 0.855173211753938,
+      "rho_w_len": -0.20754478408035762,
+      "ent_p": 0.345041161637278,
+      "ent_p_meanlp": 2.056820089449364,
+      "top_is_shortest": 0.42,
+      "top_p_gt_099": 0.31,
+      "w_len_seqsoftmax_vs_meanlp": 0.5580952380952382,
+      "cos_A_wA": 0.9988385130732709,
+      "scale_wA_over_A": 0.9078914152386223,
+      "cov_A_len": -5.539904656241986,
+      "cov_wA_len": -5.098059859628669,
+      "rho_A_len": -0.1163769362354563
+    }
+  }
+}

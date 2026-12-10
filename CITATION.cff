@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "This is an unpublished research project. The paper is in preparation; citation and author metadata are provisional."
+title: "DC-GRPO: Conditioning Group-Relative Advantages on Direction Uncertainty in Low-Resource Machine Translation"
+type: software
+authors:
+  - family-names: "Shrivastava"
+    given-names: "Tanmay Kumar"
+abstract: >-
+  Research source and aggregate evidence for semantic-consensus-conditioned
+  group-relative policy optimization. First-author research by Tanmay Kumar
+  Shrivastava under the guidance of PI Dr. Rajesh Kumar Mundotiya, MATRA Lab,
+  Department of Computer Science and Engineering, IIT Bhilai.
+  Paper in preparation; no publication or acceptance is claimed.
+keywords:
+  - reinforcement learning
+  - machine translation
+  - GRPO
+  - semantic uncertainty
+  - reproducibility
